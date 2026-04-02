@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+@theme {
+  --font-primary: "Plus Jakarta Sans", sans-serif;
+  --color-secondary : #F1F5F9; 
+
+  --color-primary-hover : #6059E6; 
+  --color-primary-dark : #0F1729; 
+}
